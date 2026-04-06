@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files (NEVER commit these)
+.env
+server/.env
+client/.env.local
+
+# Build output
+client/dist/
+client/build/
+
+# Uploaded files (local dev only)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Vercel
+.vercel/
